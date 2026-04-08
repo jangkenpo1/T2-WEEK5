@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 2 - Portofolio Web</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.css">
+    
+</head>
+<body class="bg-light text-dark">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Portofolio<span class="text-primary">.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#beranda">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skill">Skill</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proyek">Proyek</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="beranda" class="hero-section d-flex align-items-center bg-white border-bottom">
+        <div class="container text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-5 mb-md-0">
+                    <span class="badge bg-primary px-3 py-2 rounded-pill mb-3">Mahasiswa TI - Semester 4</span> 
+                    <h1 class="display-4 fw-bold mb-3">Halo, Saya <span class="text-primary">Galang</span></h1>
+                    <p class="lead text-secondary mb-4">Seorang junior developer yang sedang terus belajar, mengembangkan kemampuan, dan memperdalam pemahaman di dunia perkuliahan</p>
+                    <div class="d-flex gap-3 justify-content-center justify-content-md-start">
+                        <a href="#proyek" class="btn btn-primary btn-lg px-4 rounded-pill shadow-sm">Lihat Karya</a>
+                        <a href="#kontak" class="btn btn-outline-dark btn-lg px-4 rounded-pill">Hubungi Saya</a>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center">
+                    <div class="bg-light rounded-circle mx-auto border border-5 border-white shadow-lg overflow-hidden" style="width: 300px; height: 300px;">
+                        <img src="assets/Image/Profile.png" alt="Foto Profil Galang" style="width: 100%; height: 100%; object-fit: cover; object-position: 40% center; transform: scale(1.05) translateX(35px);">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TENTANG SAYA -->
+    <section id="tentang" class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="row justify-content-center">
+                <div class="col-md-8 text-center">
+                    <h2 class="fw-bold mb-3">Tentang Saya</h2>
+                    <div class="mx-auto bg-primary mb-4" style="height: 3px; width: 50px;"></div>
+                    <p class="text-muted" style="line-height: 1.8;">
+                        Halo, nama saya Lalu Galang Abdullah, saat ini saya sedang menempuh pendidikan di Universitas Mataram pada semester 4 jurusan Informatika. 
+                        Website ini saya bangun sebagai bagian dari tugas mata kuliah Pemrograman Web sekaligus untuk mengasah kemampuan saya dalam pengembangan web. 
+                        Di luar tugas perkuliahan, saya memiliki ketertarikan yang cukup besar dalam mengeksplorasi desain tampilan website agar terlihat lebih clean, user-friendly, dan mudah dioperasikan menarik, interaktif, dan user-friendly.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILL & KEAHLIAN -->
+    <section id="skill" class="py-5 bg-white border-top border-bottom">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Kemampuan Teknis & Skill</h2>
+                <div class="mx-auto bg-primary mt-2" style="height: 3px; width: 50px;"></div>
+            </div>
+            
+            <div class="row align-items-center justify-content-between g-5">
+                <div class="col-md-6">
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-semibold">HTML5 & CSS3</span>
+                            <span class="text-muted">85%</span>
+                        </div>
+                        <div class="progress" style="height: 8px;">
+                            <div class="progress-bar bg-primary progress-bar-custom" role="progressbar" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-semibold">Bootstrap 5 Framework</span>
+                            <span class="text-muted">80%</span>
+                        </div>
+                        <div class="progress" style="height: 8px;">
+                            <div class="progress-bar bg-info progress-bar-custom" role="progressbar" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-semibold">JavaScript Dasar</span>
+                            <span class="text-muted">65%</span>
+                        </div>
+                        <div class="progress" style="height: 8px;">
+                            <div class="progress-bar bg-warning progress-bar-custom" role="progressbar" style="width: 65%;"></div>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-semibold">PHP & MySQL</span>
+                            <span class="text-muted">60%</span>
+                        </div>
+                        <div class="progress" style="height: 8px;">
+                            <div class="progress-bar bg-success progress-bar-custom" role="progressbar" style="width: 60%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <div class="card bg-light border-0 p-3 text-center h-100 kartu-portofolio">
+                                <h6 class="fw-bold mb-1">Design UI</h6>
+                                <small class="text-muted">Rapi & Bersih</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="card bg-light border-0 p-3 text-center h-100 kartu-portofolio">
+                                <h6 class="fw-bold mb-1">Responsif</h6>
+                                <small class="text-muted">Mobile Ready</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="card bg-light border-0 p-3 text-center h-100 kartu-portofolio">
+                                <h6 class="fw-bold mb-1">Teamwork</h6>
+                                <small class="text-muted">Mudah Berbaur</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="card bg-light border-0 p-3 text-center h-100 kartu-portofolio">
+                                <h6 class="fw-bold mb-1">Adaptif</h6>
+                                <small class="text-muted">Cepat Belajar</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- PORTFOLIO -->
+    <section id="proyek" class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Proyek & Tugas</h2>
+                <div class="mx-auto bg-primary mt-2 mb-3" style="height: 3px; width: 50px;"></div>
+                <p class="text-muted">Beberapa hasil karya yang sudah pernah saya kerjakan sejauh ini.</p>
+            </div>
+            
+            <div class="row g-4 text-start">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100 proyek-item bg-white">
+                        <img src="assets/Image/projek1.jpg" class="card-img-top" alt="Preview Web Company Profile" style="height: 180px; object-fit: cover; object-position: top center; background-color: #e9ecef;">
+                        <div class="card-body p-4">
+                            <span class="badge bg-primary-subtle text-primary mb-2">HTML / CSS</span>
+                            <h5 class="card-title fw-bold">Tugas 1: Web Statis</h5>
+                            <p class="card-text text-muted small">Website statis sederhana untuk profil suatu bisnis kecil, dibuat tanpa framework UI sama sekali, hanya HTML dan CSS murni.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100 proyek-item bg-white">
+                        <img src="assets/Image/projek2.jpg" class="card-img-top" alt="Preview Landing Page Portofolio" style="height: 180px; object-fit: cover; object-position: top center; background-color: #343a40;">
+                        <div class="card-body p-4">
+                            <span class="badge bg-info-subtle text-info mb-2">Bootstrap 5</span>
+                            <h5 class="card-title fw-bold">Tugas 2: Landing Page</h5>
+                            <p class="card-text text-muted small">Halaman web portofolio ini sendiri, yang menekankan penggunaan Grid, Flexbox, dan komponen bawaan Bootstrap.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100 proyek-item bg-white">
+                        <img src="assets/Image/projek3.jpg" class="card-img-top" alt="Preview Aplikasi Kasir" style="height: 180px; object-fit: cover; object-position: top center; background-color: #0d6efd;">
+                        <div class="card-body p-4">
+                            <span class="badge bg-warning-subtle text-warning mb-2">PHP / MySQL</span>
+                            <h5 class="card-title fw-bold">Mini Project Web</h5>
+                            <p class="card-text text-muted small">Sebuah rencana sistem informasi web kasir sederhana untuk final project, menggunakan database MySQL dan PHP lokal.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="kontak" class="bg-dark text-white pt-5 pb-4">
+        <div class="container text-center">
+            <h4 class="fw-bold mb-3">Mari Terhubung</h4>
+            <p class="text-white-50 mb-4 mx-auto" style="max-width: 500px;">Saya terbuka jika ada diskusi terkait tugas, kolaborasi kelompok, atau sekadar sharing seputar pemrograman web.</p>
+            
+            <div class="d-flex justify-content-center gap-3 mb-4">
+                <a href="mailto:abdullahgalang06@gmail.com" class="text-white text-decoration-none px-3 py-2 bg-secondary rounded"><small>Email</small></a>
+                <a href="https://github.com/jangkenpo1" target="_blank" rel="noopener noreferrer" class="text-white text-decoration-none px-3 py-2 bg-secondary rounded"><small>GitHub</small></a>
+                <a href="https://www.instagram.com/_lang.exe?igsh=c2JlcnQybDF4c3E2" target="_blank" rel="noopener noreferrer" class="text-white text-decoration-none px-3 py-2 bg-secondary rounded"><small>Instagram</small></a>
+            </div>
+            
+            <hr class="border-secondary mb-4">
+            <p class="m-0 text-white-50 small">&copy; 2026 Tugas 2 PemWeb (T2-WEEK5). Dikerjakan menggunakan Bootstrap 5.</p>
+        </div>
+    </footer>
+</body>
+</html>
